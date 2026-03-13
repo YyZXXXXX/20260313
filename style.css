@@ -1,0 +1,89 @@
+*{
+    /*border: solid 1px black; /*這裡是css的通配符，會套用到所有的元素上*/
+    font-size: 20px; /*所有文字大小*/
+    letter-spacing: 2px; /*字間距大*/
+
+  
+    
+}
+html{
+    /*border: solid 1px rgb(96, 102, 150); /*這裡是html元素的css，會套用到html元素上*/
+    /*background-color: rgb(230, 208, 175); /*這裡是html元素的css，會套用到html元素上，設定背景顏色為rgb(230, 208, 175)*/
+    height: 100%; /*這裡是html元素的css，會套用到html元素上，設定高度為100%*/
+    width: 100%; /*這裡是html元素的css，會套用到html元素上，設定寬度為100%*/
+}
+
+body{
+    /*border: solid 1px rgb(96, 102, 150); /*這裡是body元素的css，會套用到body元素上*/
+    /*background-color: rgb(230, 208, 175); /*這裡是body元素的css，會套用到body元素上，設定背景顏色為rgb(230, 208, 175)*/
+    height: 100%; /*這裡是body元素的css，會套用到body元素上，設定高度為100%*/
+    width: 100%; /*這裡是body元素的css，會套用到body元素上，設定寬度為100%*/
+    /*把.card div置中顯在視窗中間*/
+    display: flex; /*這裡是body元素的css，會套用到body元素上，設定display為flex*/
+    justify-content: center; /*這裡是body元素的css，會套用到body元素上，設定justify-content為center*/
+    /*align-items: center; /*這裡是body元素的css，會套用到body元素上，設定align-items為center*/
+}
+
+.card{
+    /*border: solid 2px rgb(96, 102, 150); /*這裡是class為card的元素的css，會套用到class為card的元素上*/
+    background-color: rgb(241, 241, 241); /*這裡是class為card的元素的css，會套用到class為card的元素上，設定背景顏色為rgb(230, 208, 175)*/
+    /*height: 500px; /*這裡是class為card的元素的css，會套用到class為card的元素上，設定高度為200px*/
+    width: 70%; /*這裡是class為card的元素的css，會套用到class為card的元素上，設定寬度為200px*/
+    display: flex;
+}
+.left{
+    /*border: solid 1px rgb(96, 102, 150); /*這裡是class為left的元素的css，會套用到class為left的元素上*/
+    background-color: rgb(238, 239, 245); /*這裡是class為left的元素的css，會套用到class為left的元素上，設定背景顏色為rgb(230, 208, 175)*/
+    width: 30%;
+    background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Roasted_coffee_beans.jpg/1280px-Roasted_coffee_beans.jpg');
+    background-size: cover;
+}
+.right{
+    /*border: solid 1px rgb(96, 102, 150); /*這裡是class為right的元素的css，會套用到class為right的元素上*/
+    background-color: rgb(245, 245, 247); /*這裡是class為right的元素的css，會套用到class為right的元素上，設定背景顏色為rgb(230, 208, 175)*/
+    width: 70%;
+}
+
+h1,h2,h3,p{
+    /*margin: 10px 30px ; /*這裡是設定h2元素的外邊距為10px*/
+    padding: 10px ; /*這裡是設定h2元素的內邊距為10px*/
+    
+    
+}
+h1{
+    /*border: solid 1px rgb(96, 102, 150); */
+    font-size: 40px;
+}
+.s_text{
+    /*border: solid 1px rgb(96, 102, 150); */
+    font-size: 20px;
+    margin-left: 10px;
+}
+ul{
+    display: flex;
+}
+li{
+    flex: 1;
+}
+li h3 {
+    background-color: brown;
+    color: white;
+    cursor: pointer;
+}
+li h3:hover {
+    animation: shake 0.5s;
+}
+li > :not(h3) {
+    display: none;
+}
+li:hover > :not(h3) {
+    display: block;
+}
+@keyframes shake {
+    0% { transform: translateX(0); }
+    25%, 75% { transform: translateX(-5px); }
+    50% { transform: translateX(5px); }
+    100% { transform: translateX(0); }
+}
+
+
